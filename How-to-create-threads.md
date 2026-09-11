@@ -1,7 +1,7 @@
 For every trigger in your mod, you need to register a thread. This **MUST** be done in the `Awake()` method of your mod.
 
 ```csharp
-CUButtApi.CreateThread(string name, float priority)
+CUButtAPI.CreateThread(string name, float priority)
 ```
 
 The following threads are currently available in the mod:
